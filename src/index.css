@@ -1,0 +1,42 @@
+@import "tailwindcss";
+@import "@fontsource-variable/fraunces";
+@import "@fontsource-variable/cormorant-garamond";
+@import "@fontsource-variable/inter";
+
+@theme {
+  --font-display: "Fraunces Variable", ui-serif, Georgia, serif;
+  --font-accent: "Cormorant Garamond Variable", ui-serif, Georgia, serif;
+  --font-body: "Inter Variable", system-ui, sans-serif;
+
+  --color-ink: #0e0d0b;
+  --color-charcoal: #17140f;
+  --color-ivory: #f7f3ea;
+  --color-parchment: #ece4d3;
+  --color-gold: #b4924c;
+  --color-gold-light: #d9c48f;
+  --color-stone: #8a8175;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--color-ivory);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-accent {
+  font-family: var(--font-accent);
+}
+
+.tracking-wide-luxe {
+  letter-spacing: 0.28em;
+}
